@@ -4,24 +4,14 @@ Persona avatars, hosted so tools (lets-ask, Slack bots, docs, slides) can refere
 
 ## Layout
 
-One folder per persona. Each holds up to three variants:
+One folder per persona: `red`, `blue`, `green`, `purple`, `yellow`, `datum`, `launchwell`, `artifact`. Each holds four variants:
 
 | File | What | Size |
 |---|---|---|
 | `portrait.png` | Full-body character portrait | 1254×1254 |
 | `avatar.png` | Face close-up | 1254×1254 |
+| `avatar-512.png` | Face close-up, resized from `avatar.png` (Slack profile photo size) | 512×512 |
 | `avatar-60.png` | Small face icon (Slack message icon size) | 60×60 |
-
-| Persona | portrait | avatar | avatar-60 |
-|---|---|---|---|
-| red | ✓ | ✓ | ✓ |
-| blue | ✓ | ✓ | ✓ |
-| green | ✓ | ✓ | ✓ |
-| purple | ✓ | ✓ | ✓ |
-| yellow | ✓ | ✓ | ✓ |
-| datum | ✓ | ✓ | ✓ |
-| launchwell | ✓ | ✓ | ✓ |
-| artifact | ✓ | ✓ | ✓ |
 
 ## Referencing an image
 
