@@ -13,6 +13,8 @@ One folder per persona: `red`, `blue`, `green`, `purple`, `yellow`, `datum`, `la
 | `avatar-512.png` | Face close-up, resized from `avatar.png` (Slack profile photo size) | 512×512 |
 | `avatar-60.png` | Small face icon (Slack message icon size) | 60×60 |
 
+`jed/` holds a face-only caricature, so it has no `portrait.png` and its `avatar.png` is 540×540 (source size).
+
 Group pictures live in `team/`:
 
 | File | What | Size |
