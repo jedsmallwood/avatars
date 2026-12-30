@@ -4,7 +4,7 @@ Persona avatars, hosted so tools (lets-ask, Slack bots, docs, slides) can refere
 
 ## Layout
 
-One folder per persona: `red`, `blue`, `green`, `purple`, `teal`, `yellow`, `datum`, `launchwell`, `artifact`, `signal`, `trace`, `chad`. Each holds four variants:
+One folder per persona: `red`, `blue`, `green`, `purple`, `teal`, `yellow`, `datum`, `launchwell`, `artifact`, `signal`, `trace`, `chad`, `niko`. Each holds four variants:
 
 | File | What | Size |
 |---|---|---|
@@ -20,7 +20,7 @@ Group pictures live in `team/`:
 | File | What | Size |
 |---|---|---|
 | `ede-team.png` | Blue, Green, Red, Purple, Teal and Yellow posed together | 1920×1080 |
-| `tools-team.png` | Trace, Launchwell, Datum, Artifact, Chad and Signal in the workshop | 1536×1024 |
+| `tools-team.png` | Trace, Launchwell, Niko, Datum, Artifact, Chad and Signal in the workshop | 1536×1024 |
 
 ## Referencing an image
 
